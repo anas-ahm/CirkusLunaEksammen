@@ -1,0 +1,167 @@
+/* The booking page uses the theme variables from site.css
+   (--red, --radius, etc.). Make sure site.css loads first.   */
+
+/* ─── "Book" / action button ────────────────────────────────── */
+.book-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    background: var(--red);
+    border: 0.5px solid var(--red);
+    border-radius: var(--radius);
+    font-size: 12px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.12s;
+}
+
+.book-button:hover {
+    background: var(--red-dark);
+    border-color: var(--red-dark);
+}
+
+.filter-input[type="date"] {
+    color: transparent;
+}
+
+/* ─── Seat checkboxes ───────────────────────────────────────── */
+/* All four seat states share the same shape and size. */
+.seats-checkbox-isavailable-vip,
+.seats-checkbox-isbooked-vip,
+.seats-checkbox-isavailable-normal,
+.seats-checkbox-isbooked-normal {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 6px 6px 3px 3px;
+    border: none;
+    margin: 0;
+    position: relative;
+    display: inline-block;
+}
+
+/* VIP available — gold, selectable */
+.seats-checkbox-isavailable-vip {
+    background: #EF9F27;
+    cursor: pointer;
+}
+
+/* Selected VIP — red (matches the circus theme) */
+.seats-checkbox-isavailable-vip:checked {
+    background: var(--red);
+}
+
+/* VIP already booked — gray, not clickable */
+.seats-checkbox-isbooked-vip {
+    background: #B4B2A9;
+    cursor: not-allowed;
+}
+
+/* Normal available — green, selectable */
+.seats-checkbox-isavailable-normal {
+    background: #5DCAA5;
+    cursor: pointer;
+}
+
+/* Selected normal — red (matches the circus theme) */
+.seats-checkbox-isavailable-normal:checked {
+    background: var(--red);
+}
+
+/* Normal already booked — gray, not clickable */
+.seats-checkbox-isbooked-normal {
+    background: #B4B2A9;
+    cursor: not-allowed;
+}
+
+/* ─── Seat layout ───────────────────────────────────────────── */
+.vip-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    max-width: calc(10 * 26px + 9 * 6px);
+    margin: 0 auto 1.5rem;
+}
+
+.normal-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    max-width: calc(20 * 26px + 19 * 6px);
+    margin: 0 auto;
+}
+
+.stage {
+    background: #c8a84b;
+    border-radius: 50%;
+    width: 220px;
+    height: 60px;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #412402;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.seat-text {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #412402;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.seat-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 1.5rem;
+}
+
+.seating-container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+/* ─── Responsive: phones ────────────────────────────────────── */
+@media (max-width: 600px) {
+    /* The seat grid uses fixed pixel widths above. On a narrow
+       phone the rows would overflow the screen, so we let them
+       wrap by relaxing the max-width. */
+    .vip-section,
+    .normal-section {
+        max-width: 100%;
+        padding: 0 1rem;
+    }
+
+    .stage {
+        width: 80%;
+        max-width: 220px;
+    }
+
+    .seating-container {
+        padding: 1.5rem 0;
+    }
+
+    .seat-title {
+        font-size: 18px;
+    }
+
+    .seat-text {
+        font-size: 14px;
+    }
+}

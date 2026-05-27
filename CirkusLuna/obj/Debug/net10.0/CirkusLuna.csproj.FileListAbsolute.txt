@@ -29,7 +29,6 @@
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/scopedcss/bundle/CirkusLuna.styles.css
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/scopedcss/projectbundle/CirkusLuna.bundle.scp.css
-/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/ph1lsafxk9-{0}-b9sayid5wm-b9sayid5wm.gz
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/glsw79uebo-{0}-61n19gt1b8-61n19gt1b8.gz
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/6fzmmex90j-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/rqjke9wa0q-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -104,3 +103,9 @@
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/CirkusLuna.pdb
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/CirkusLuna.genruntimeconfig.cache
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/ref/CirkusLuna.dll
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/CirkusLuna.sourcelink.json
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/onoz8tjhcb-{0}-m9t915rzrz-m9t915rzrz.gz
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/c8pv6ccky2-{0}-581az6o6so-581az6o6so.gz
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/874vfg93tr-{0}-6pccov7rxz-6pccov7rxz.gz
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/brala9m3dm-{0}-euhjrdf93s-euhjrdf93s.gz
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/obj/Debug/net10.0/compressed/ph1lsafxk9-{0}-mvbpeayobw-mvbpeayobw.gz

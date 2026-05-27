@@ -8,7 +8,7 @@
     <!-- Admin title and add admin button-->
     <div class="admin-title-div">
         <h1>Admins</h1>
-        <a href="/Admin/CreateEmployees?addingrole=admin">+ Add admin</a>
+        <a href="/AdminPages/CreateEmployees?addingrole=admin">+ Add admin</a>
     </div>
     
     
@@ -30,7 +30,7 @@
                     <p class="admin-list-text">@admin._Email</p>
                 </div>
                 
-                <a class="edit-button" href="/admin/editemployees?adminId=@admin._Id&isAdmin=true">Edit Admin</a>
+                <a class="edit-button" href="/adminPages/editemployees?adminId=@admin._Id&isAdmin=true">Edit Admin</a>
 
             </div>
         }
@@ -40,7 +40,7 @@
     <!-- Artist title and add Artist button-->
     <div class="admin-title-div">
         <h1>Artists</h1>
-        <a href="/Admin/CreateEmployees?addingrole=artist">+ Add Artist</a>
+        <a href="/AdminPages/CreateEmployees?addingrole=artist">+ Add Artist</a>
     </div>
     
     
@@ -62,7 +62,7 @@
                     <p class="admin-list-text">@artist._Email</p>
                 </div>
                 
-                <a class="edit-button" href="/admin/editemployees?artistId=@artist._Id&isArtist=true">Edit Artist</a>
+                <a class="edit-button" href="/adminPages/editemployees?artistId=@artist._Id&isArtist=true">Edit Artist</a>
 
             </div>
         }
@@ -72,7 +72,7 @@
     <!-- Show title and add show button-->
     <div class="admin-title-div">
         <h1>Shows</h1>
-        <a href="/Admin/CreateNewShow">+ Add Show</a>
+        <a href="/AdminPages/CreateNewShow">+ Add Show</a>
     </div>
     
     
@@ -103,7 +103,7 @@
                     }
                 </div>
                 
-                <a class="edit-button" href="/admin/editshow?showId=@show._ShowId">Edit Show</a>
+                <a class="edit-button" href="/adminPages/editshow?showId=@show._ShowId">Edit Show</a>
             </div>
         }
     </div>
@@ -112,7 +112,7 @@
     <!-- News title and add news button-->
     <div class="admin-title-div">
         <h1>News</h1>
-        <a href="/Admin/CreateNews">+ Add news</a>
+        <a href="/AdminPages/CreateNews">+ Add news</a>
     </div>
     
     
@@ -132,7 +132,7 @@
 
                 </div>
                 
-                <a class="edit-button" href="/admin/editnews?newsId=@news._NewsId">Edit News</a>
+                <a class="edit-button" href="/adminPages/editnews?newsId=@news._NewsId">Edit News</a>
 
             </div>
         }

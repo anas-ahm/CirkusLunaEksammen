@@ -9,3 +9,4 @@
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/refint/CirkusLunaLibrary.dll
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.pdb
 /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/ref/CirkusLunaLibrary.dll
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.sourcelink.json

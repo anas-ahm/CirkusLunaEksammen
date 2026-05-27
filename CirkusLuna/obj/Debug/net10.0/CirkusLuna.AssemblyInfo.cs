@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CirkusLuna")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0cda78f250fc9b73e1d774ba0fa521ddee19089a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CirkusLuna")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CirkusLuna")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

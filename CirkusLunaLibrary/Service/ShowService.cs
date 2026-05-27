@@ -18,13 +18,14 @@ namespace CirkusLunaLibrary.Service
         // Add Show method
         public bool AddShow(Show show)
         {
-            if (show != null)
+            if (show == null)
             {
-                return _ShowRepository.AddShow(show);
+                throw new Exception("Couldnt create a new admin. are you sure all parameters are passed through?");
             }
             else
             {
-                throw new Exception("Couldnt create a new admin. are you sure all parameters are passed through?");
+                return _ShowRepository.AddShow(show);
+
             }
         }
         
@@ -39,21 +40,42 @@ namespace CirkusLunaLibrary.Service
         // Get show by id
         public Show GetShowById(int id)
         {
-            return _ShowRepository.GetShowById(id);
+            if (id == 0 || id == null)
+            {
+                throw new Exception("id is null or 0, are you sure you're passing it through?");
+            }
+            else
+            {
+                return _ShowRepository.GetShowById(id);
+            }
         }
         
         
         // Delete show 
         public void DeleteShow(int id)
         {
-            _ShowRepository.DeleteShow(id);
+            if (id == 0 || id == null)
+            {
+                throw new Exception("id is null or 0, are you sure you're passing it through?");
+            }
+            else
+            {
+                _ShowRepository.DeleteShow(id);
+            }
         }
         
         
         // Edit Show
         public void EditShow(Show show)
         {
-            _ShowRepository.EditShow(show);
+            if (show == null)
+            {
+                throw new Exception("show is null, check if its passed through correctly");
+            }
+            else
+            {
+                _ShowRepository.EditShow(show);
+            }
         }
 
         public List<Show> SortShowsByCity(List<Show> shows)

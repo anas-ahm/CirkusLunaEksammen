@@ -8,14 +8,6 @@
     "_PhoneNumber": "11223344"
   },
   {
-    "_Skill": "Clowning, Mime",
-    "_Id": 4,
-    "_Name": "Bertie",
-    "_Age": 42,
-    "_Email": "bertie@mail.com",
-    "_PhoneNumber": "44556677"
-  },
-  {
     "_Skill": "Trapeze, Acrobatics",
     "_Id": 5,
     "_Name": "Lena",
@@ -46,5 +38,13 @@
     "_Age": 40,
     "_Email": "rodrigo@email.com",
     "_PhoneNumber": "11223344"
+  },
+  {
+    "_Skill": null,
+    "_Id": 4,
+    "_Name": "Bertie",
+    "_Age": 41,
+    "_Email": "bertie@mail.com",
+    "_PhoneNumber": null
   }
 ]

@@ -19,13 +19,13 @@ namespace CirkusLunaLibrary.Service
         // Add News method
         public bool AddNews(News news)
         {
-            if (news != null)
+            if (news == null)
             {
-                return _NewsRepository.AddNews(news);
+                throw new Exception("Couldn't find news, check if all parameters are send correct!");
             }
             else
             {
-                throw new Exception("Couldnt create a new admin. are you sure all parameters are passed through?");
+                return _NewsRepository.AddNews(news);
             }
         }
         
@@ -40,24 +40,43 @@ namespace CirkusLunaLibrary.Service
         // Get news by id
         public News GetNewsById(int id)
         {
-            return _NewsRepository.GetNewsById(id);
+            if (id == null)
+            {
+                throw new Exception("id is null, are you sure you're passing it through?");
+            }
+            else
+            {
+                return _NewsRepository.GetNewsById(id);
+
+            }
         }
         
         
         // Delete news 
         public void DeleteNews(int id)
         {
-            _NewsRepository.DeleteNews(id);
+            if (id == null)
+            {
+                throw new Exception("Couldn't find news to delete");
+            }
+            else
+            {
+                _NewsRepository.DeleteNews(id);
+            }
         }
         
         
         // Edit News
         public void EditNews(News news)
         {
-            _NewsRepository.EditNews(news);
+            if (news == null)
+            {
+                throw new Exception("Couldn't find news to edit");
+            }
+            else
+            {
+                _NewsRepository.EditNews(news);
+            }
         }
-        
-        
-
     }
 }

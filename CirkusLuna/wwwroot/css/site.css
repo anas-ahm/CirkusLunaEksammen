@@ -1,5 +1,25 @@
+/* ─── Theme variables ───────────────────────────────────────── */
+/* These are CSS variables. Change them here once and the whole
+   site updates. Use them anywhere with var(--name).           */
+:root {
+  --red: #b3000c;          /* main circus red, used for accents */
+  --red-dark: #7a0008;     /* darker red for hover states       */
+  --red-soft: #fff5f5;     /* very light red for backgrounds    */
+  --text: #1a1a1a;         /* main text color                   */
+  --text-muted: #666;      /* secondary text                    */
+  --text-light: #888;      /* labels and small text             */
+  --border: #e5e5e5;       /* default border color              */
+  --bg: #ffffff;           /* card / panel background           */
+  --bg-soft: #fafafa;      /* slightly off-white background     */
+  --radius: 8px;           /* default rounded corners           */
+  --radius-lg: 12px;       /* larger rounded corners for cards  */
+}
+
+/* ─── Base ──────────────────────────────────────────────────── */
 html {
   font-size: 14px;
+  position: relative;
+  min-height: 100%;
 }
 
 @media (min-width: 768px) {
@@ -8,24 +28,367 @@ html {
   }
 }
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
 body {
   margin-bottom: 60px;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem var(--red);
+}
+
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
   color: var(--bs-secondary-color);
   text-align: end;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+/* ─── Header & nav ──────────────────────────────────────────── */
+.site-header {
+  background: var(--bg);
+  border-bottom: 0.5px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+/* ─── Logo ──────────────────────────────────────────────────── */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  gap: 1px;
+}
+
+.site-logo {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--red);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.site-logo:hover {
+  cursor: pointer;
+  color: var(--red-dark);
+}
+
+.site-logo-text {
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--red);
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.site-logo-text:hover {
+  cursor: pointer;
+  color: var(--red-dark);
+}
+
+/* ─── Nav links ─────────────────────────────────────────────── */
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  flex: 1;
+}
+
+.nav-links { justify-content: flex-start; }
+.nav-links.nav-right { justify-content: flex-end; }
+
+.nav-links .nav-link {
+  font-size: 13px;
+  font-weight: 500;
+  color: #444;
+  text-decoration: none;
+  transition: color 0.15s ease;
+  white-space: nowrap;
+}
+
+.nav-links .nav-link:hover {
+  color: var(--red);
+}
+
+.nav-login {
+  padding: 0.4rem 1rem;
+  border: 0.5px solid var(--red);
+  border-radius: var(--radius);
+  color: var(--red);
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.nav-login:hover {
+  background: var(--red);
+  color: #fff;
+}
+
+/* ─── Global content container ──────────────────────────────── */
+.content-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* ─── Home page sections ────────────────────────────────────── */
+.show-section,
+.news-section {
+  margin-bottom: 3rem;
+}
+
+.show-section h2,
+.news-section h2 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+  color: var(--text);
+}
+
+/* ─── Filter form ───────────────────────────────────────────── */
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg);
+  border: 0.5px solid rgba(0, 0, 0, 0.12);
+  border-radius: var(--radius-lg);
+}
+
+.filter-unit {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 140px;
+}
+
+.filter-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.filter-input {
+  height: 36px;
+  padding: 0 10px;
+  border: 0.5px solid rgba(0, 0, 0, 0.25);
+  border-radius: var(--radius);
+  font-size: 14px;
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s;
+  font-family: inherit;
+}
+
+.filter-input:focus {
+  border-color: var(--red);
+}
+
+.filter-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Primary action button: red */
+.filter-actions button[type="submit"] {
+  height: 36px;
+  padding: 0 1rem;
+  background: var(--red);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+
+.filter-actions button[type="submit"]:hover {
+  background: var(--red-dark);
+}
+
+.filter-actions a {
+  height: 36px;
+  padding: 0 1rem;
+  border: 0.5px solid rgba(0, 0, 0, 0.25);
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--text-muted);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  transition: background 0.12s;
+}
+
+.filter-actions a:hover {
+  background: #f0efe9;
+}
+
+/* ─── Show table ────────────────────────────────────────────── */
+.show-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.show-table thead th {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-light);
+  padding: 0 12px 8px;
+  text-align: left;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.1);
+}
+
+.show-table tbody tr {
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.08);
+  transition: background 0.1s;
+}
+
+.show-table tbody tr:hover {
+  background: rgba(0, 0, 0, 0.025);
+}
+
+.show-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.show-table tbody td,
+.show-table tbody th {
+  padding: 12px;
+  color: var(--text);
+  vertical-align: middle;
+  font-weight: 400;
+  text-align: left;
+}
+
+/* "Book" link inside the table — red so it stands out as the
+   action on each row */
+.show-table tbody th a {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  background: var(--red);
+  border: 0.5px solid var(--red);
+  border-radius: var(--radius);
+  font-size: 12px;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.12s;
+}
+
+.show-table tbody th a:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+}
+
+.sold-out-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius);
+  font-size: 12px;
+  font-weight: 500;
+  background: #e8e7e2;
+  color: #6b6a67;
+  margin: 0;
+}
+
+/* ─── Responsive: phones and small tablets ──────────────────── */
+@media (max-width: 768px) {
+  /* Let the header shrink and the inner padding tighten up.
+     The nav itself is flex with three children, so we let the
+     left/right link lists shrink rather than break the layout. */
+  .site-header-inner {
+    padding: 0 1rem;
+  }
+
+  .site-nav {
+    gap: 0.5rem;
+  }
+
+  .nav-links {
+    gap: 0.75rem;
+  }
+
+  .site-logo {
+    font-size: 20px;
+  }
+
+  /* Hide the tagline on small screens to save space */
+  .site-logo-text {
+    display: none;
+  }
+
+  .nav-links .nav-link {
+    font-size: 12px;
+  }
+
+  .content-container {
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Filter form stacks vertically so each field is full width */
+  .filter-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-actions {
+    width: 100%;
+  }
+
+  .filter-actions button[type="submit"],
+  .filter-actions a {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .show-table {
+    font-size: 12px;
+  }
+
+  .show-table thead th,
+  .show-table tbody td,
+  .show-table tbody th {
+    padding: 10px 6px;
+  }
 }

@@ -19,13 +19,13 @@ namespace CirkusLunaLibrary.Service
         // Add Artist method
         public bool AddArtist(Artist artist)
         {
-            if (artist != null)
+            if (artist == null)
             {
-                return _ArtistRepository.AddArtist(artist);
+                throw new Exception("artist is null, are you sure you're passing it through?");
             }
             else
             {
-                throw new Exception("Couldnt create a new admin. are you sure all parameters are passed through?");
+                return _ArtistRepository.AddArtist(artist);
             }
         }
         
@@ -33,28 +33,50 @@ namespace CirkusLunaLibrary.Service
         // Load all artists method
         public List<Artist> LoadAllArtists()
         {
+            
             return _ArtistRepository.LoadAllArtists();
         }
-        
         
         // Get artist by id
         public Artist GetArtistById(int id)
         {
-            return _ArtistRepository.GetArtistById(id);
+            if (id == 0 || id == null)
+            {
+                throw new Exception("id is null or 0, are you sure you're passing it through?");
+            }
+            else
+            {
+                return _ArtistRepository.GetArtistById(id);
+            }
         }
         
         
         // Delete artist 
         public void DeleteArtist(int id)
         {
-            _ArtistRepository.DeleteArtist(id);
+            if (id == 0 || id == null)
+            {
+                throw new Exception("id is null or 0, are you sure you're passing it through?");
+            }
+            else
+            {
+                _ArtistRepository.DeleteArtist(id);
+
+            }
         }
         
         
         // Edit Artist
         public void EditArtist(Artist artist)
         {
-            _ArtistRepository.EditArtist(artist);
+            if (artist == null)
+            {
+                throw new Exception("artist is null, are you sure you're passing it through?");
+            }
+            else
+            {
+                _ArtistRepository.EditArtist(artist);
+            }
         }
         
         

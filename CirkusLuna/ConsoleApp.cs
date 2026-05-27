@@ -34,6 +34,9 @@ public static class ConsoleMenu
             
             char input = Console.ReadKey(true).KeyChar; 
             
+            
+            
+            
             // Show options
             if (input == '1') 
             { 
@@ -48,8 +51,10 @@ public static class ConsoleMenu
                     
                     char optionInput = Console.ReadKey(true).KeyChar;
 
+                    
+                    
+                    
                     // Create show
-           
                     if (optionInput == '1')
                     {
                         Show newShow = new Show();
@@ -156,6 +161,9 @@ public static class ConsoleMenu
 
                     }
 
+                    
+                    
+                    
                     // Edit show
                     if (optionInput == '2')
                     {
@@ -322,6 +330,8 @@ public static class ConsoleMenu
                     }
             
                     
+                    
+                    
                     // Delete show
                     if (optionInput == '3')
                     {
@@ -379,6 +389,9 @@ public static class ConsoleMenu
                             }
                         }
                     }
+                    
+                    
+                    
 
                     // Get all shows
                     if (optionInput == '4')
@@ -399,6 +412,7 @@ public static class ConsoleMenu
                             foreach (Artist artist in show._Artist )
                             {
                                 Console.WriteLine("  * " + artist._Name + " - " + artist._Skill);
+                                Console.WriteLine();
                             }
                     
                             Console.WriteLine("");
@@ -408,12 +422,15 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // go back to main menu
                     if (optionInput == '5')
                     {
                         break;
                     }
-            
+                    
                     // exception
                     else
                     {
@@ -423,6 +440,7 @@ public static class ConsoleMenu
             }
     
     
+            
     
             // News options
             else if (input == '2')
@@ -438,6 +456,8 @@ public static class ConsoleMenu
         
                     char optionInput = Console.ReadKey(true).KeyChar;
             
+                    
+                    
             
                     // Create new news
                     if (optionInput == '1')
@@ -464,6 +484,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // Edit news
                     if (optionInput == '2')
                     {
@@ -525,7 +548,10 @@ public static class ConsoleMenu
                         Console.WriteLine("Enter any key to continue");
                         Console.ReadKey(true);
                     }
-            
+                    
+                    
+                    
+                    
                     // Delete news
                     if (optionInput == '3')
                     {
@@ -581,7 +607,10 @@ public static class ConsoleMenu
                             }
                         }
                     }
-            
+                    
+                    
+                    
+                    
                     // Get all News
                     if (optionInput == '4')
                     {
@@ -600,6 +629,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // go back to main menu
                     if (optionInput == '5')
                     {
@@ -613,10 +645,10 @@ public static class ConsoleMenu
                     }
                 } 
             }
-        
-        
-        
     
+            
+            
+            
             // Employees (Admins & Artists)
             else if (input == '3')
             {
@@ -635,6 +667,9 @@ public static class ConsoleMenu
         
                     char optionInput = Console.ReadKey(true).KeyChar;
             
+                    
+                    
+                    
                     // Create Admin
                     if (optionInput == '1')
                     {
@@ -681,6 +716,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // Edit Admin
                     if (optionInput == '2')
                     { 
@@ -763,6 +801,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // Delete Admin
                     if (optionInput == '3')
                     {
@@ -819,6 +860,9 @@ public static class ConsoleMenu
                         }
                     }
             
+                    
+                    
+                    
                     // Get all admins
                     if (optionInput == '4')
                     {
@@ -838,6 +882,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // Create Artist
                     if (optionInput == '5')
                     {
@@ -886,6 +933,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // Edit Artist
                     if (optionInput == '6')
                     {
@@ -973,6 +1023,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // Delete Artist
                     if (optionInput == '7')
                     { 
@@ -1029,6 +1082,9 @@ public static class ConsoleMenu
                         }
                     }
             
+                    
+                    
+                    
                     // Get all artists
                     if (optionInput == '8')
                     {
@@ -1050,6 +1106,9 @@ public static class ConsoleMenu
                         Console.ReadKey(true);
                     }
             
+                    
+                    
+                    
                     // go back to main menu
                     if (optionInput == '9')
                     {
