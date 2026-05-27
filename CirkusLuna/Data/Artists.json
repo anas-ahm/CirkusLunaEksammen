@@ -1,0 +1,50 @@
+[
+  {
+    "_Skill": "Juggling, Fire throwing",
+    "_Id": 1,
+    "_Name": "Jonas",
+    "_Age": 28,
+    "_Email": "Jonas@mail.com",
+    "_PhoneNumber": "11223344"
+  },
+  {
+    "_Skill": "Clowning, Mime",
+    "_Id": 4,
+    "_Name": "Bertie",
+    "_Age": 42,
+    "_Email": "bertie@mail.com",
+    "_PhoneNumber": "44556677"
+  },
+  {
+    "_Skill": "Trapeze, Acrobatics",
+    "_Id": 5,
+    "_Name": "Lena",
+    "_Age": 31,
+    "_Email": "lena@mail.com",
+    "_PhoneNumber": "55667788"
+  },
+  {
+    "_Skill": "Magic, Illusionism",
+    "_Id": 7,
+    "_Name": "Isadora",
+    "_Age": 27,
+    "_Email": "isadora@mail.com",
+    "_PhoneNumber": "77889900"
+  },
+  {
+    "_Skill": "Stilt Walking, Fire Breathing",
+    "_Id": 8,
+    "_Name": "Caspar",
+    "_Age": 33,
+    "_Email": "caspar@mail.com",
+    "_PhoneNumber": "88990011"
+  },
+  {
+    "_Skill": "flying",
+    "_Id": 6,
+    "_Name": "rodrigos",
+    "_Age": 40,
+    "_Email": "rodrigo@email.com",
+    "_PhoneNumber": "11223344"
+  }
+]

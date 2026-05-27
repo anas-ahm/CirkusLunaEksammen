@@ -1,0 +1,77 @@
+@page
+@using CirkusLunaLibrary.Model
+@model CirkusLuna.Pages.AdminPages.CreateNewShowModel
+
+<div class="formular-container">
+    
+    @if (Model.showAdded == true)
+    {
+        <div class="confirmation-message">
+            Show added succesfully!
+            <a href="/admin/panel">Back to Admin panel!</a>
+        </div>
+    }
+    
+    @if (Model.showAdded == false)
+    {
+        <h2>Add new show</h2>
+
+        <form method="post">
+
+            <!-- Date and time slot -->
+            <div class="form-input-field">
+                <label class="form-label">Date and time</label>
+                <input type="datetime-local" name="DateTime" placeholder="Insert day and time for the show">
+            </div>
+
+            <!-- Max seats slot -->
+            <div class="form-input-field">
+                <label class="form-label">Max Seats</label>
+                <input type="number" class="form-input" name="MaxSeats" placeholder="Insert max amount of seats"/>
+            </div>
+
+            <!-- Max Vip seats slot -->
+            <div class="form-input-field">
+                <label class="form-label">Max Vip Seats</label>
+                <input type="number" class="form-input" name="MaxVipSeats" placeholder="Insert max amount of Vip seats"/>
+            </div>
+
+            <!-- City slot -->
+            <div class="form-input-field">
+                <label class="form-label">City</label>
+                <input type="text" class="form-input" name="City" placeholder="Insert city name"/>
+            </div>
+
+            <!-- Address slot -->
+            <div class="form-input-field">
+                <label class="form-label">Address</label>
+                <input type="text" class="form-input" name="Address" placeholder="Insert address"/>
+            </div>
+
+            <!-- Max parking slot -->
+            <div class="form-input-field">
+                <label class="form-label">Max Parking Slots</label>
+                <input type="number" class="form-input" name="MaxParkingSlots" placeholder="Insert amount of parking slots"/>
+            </div>
+            
+            <!-- Artists slot-->
+            <div class="form-input-field">
+                <label class="form-label">Choose artists that performs</label>
+                
+                @foreach (Artist artist in Model.AllArtists)
+                {
+                    <div class="form-checkbox-field">
+                        <input type="checkbox" name="SelectedArtists" value="@artist._Id"/>
+                        <label>@artist._Name — @artist._Skill</label>
+                    </div>
+                }
+            </div>
+            
+            
+            <!-- Submit button -->
+            <button type="submit" class="form-submit" asp-page-handler="Show">Confirm</button>
+
+        </form>   
+    }
+
+</div>

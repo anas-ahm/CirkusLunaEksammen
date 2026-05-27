@@ -1,0 +1,99 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = CirkusLuna
+build_property.RootNamespace = CirkusLuna
+build_property.ProjectDir = /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AboutUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWJvdXRVcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/CreateEmployees.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9DcmVhdGVFbXBsb3llZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/CreateNews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9DcmVhdGVOZXdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/CreateNewShow.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9DcmVhdGVOZXdTaG93LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/EditEmployees.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9FZGl0RW1wbG95ZWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/EditNews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9FZGl0TmV3cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/EditShow.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9FZGl0U2hvdy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/AdminPages/Panel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW5QYWdlcy9QYW5lbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Bookings/Booking1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQm9va2luZ3MvQm9va2luZzEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Bookings/Booking2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQm9va2luZ3MvQm9va2luZzIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Bookings/BookingConfirmation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQm9va2luZ3MvQm9va2luZ0NvbmZpcm1hdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/NewsPage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTmV3c1BhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLuna/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-3hmpwokjzi

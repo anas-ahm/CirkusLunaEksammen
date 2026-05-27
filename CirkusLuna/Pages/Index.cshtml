@@ -1,0 +1,112 @@
+﻿@page
+@using CirkusLunaLibrary.Model
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="content-container">
+    
+    <!-- Program section-->
+    <div class="show-section">
+        
+        <h2>Choose a day to book</h2>
+        
+        <!-- Filter -->
+        <form method="get" class="filter-form">
+            
+            <!-- Date -->
+            <div class="filter-unit">
+                <label class="filter-label">Date</label>
+                <input class="filter-input" id="dateSearch" type="date" name="filterDate"/>
+            </div>
+            
+            <!-- City -->
+            <div class="filter-unit">
+                <label class="filter-label">City</label>
+                <input class="filter-input" id="citySearch" type="text" name="filterCity"/>
+            </div>
+            
+            <!-- Submit and clear button-->
+            <div class="filter-actions">
+                <button type="submit">Submit</button>
+                <button type="submit" name="sort" value="cityName">Sort A → Z</button>
+                <a href="/">Clear</a>
+            </div>
+        </form>
+        
+        <!-- program table -->
+        <table class="show-table">
+            
+            <!-- table header -->
+            <thead>
+            <tr>
+                <th>Available Seats</th>
+                <th>Available Vip Seats</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>City</th>
+                <th>Address</th>
+                <th></th>
+            </tr>
+            </thead>
+            
+            <!-- table body -->
+            <tbody>
+            @foreach (Show show in Model.AllShows)
+            {
+                if (show._DateWithTime > DateTime.Now && (show._AvailableNormalSeats > 0 || show._AvailableVipSeats > 0))
+                {
+                    <tr data-city="@show._City.ToLower()" data-date="@show._DateWithTime.ToString("dd-MM-yyyy")">
+                        <td>@show._AvailableNormalSeats</td>
+                        <td>@show._AvailableVipSeats</td>
+                        <td>@show._DateWithTime.ToString("dd. MMM yyyy")</td>
+                        <td>@show._DateWithTime.ToString("HH:mm")</td>
+                        <th>@show._City</th>
+                        <th>@show._Address</th>
+                        <th><a href="/bookings/booking1?showId=@show._ShowId">Book</a></th>
+                    </tr>
+                }
+                else if (show._DateWithTime > DateTime.Now && (show._AvailableNormalSeats == 0 && show._AvailableVipSeats == 0))
+                {
+                    <tr data-city="@show._City.ToLower()" data-date="@show._DateWithTime.ToString("dd-MM-yyyy")">
+                        <td>@show._AvailableNormalSeats</td>
+                        <td>@show._AvailableVipSeats</td>
+                        <td>@show._DateWithTime.ToString("dd. MMM yyyy")</td>
+                        <td>@show._DateWithTime.ToString("HH:mm")</td>
+                        <th>@show._City</th>
+                        <th>@show._Address</th>
+                        <th><p class="sold-out-button">Sold out</p></th>
+                    </tr>
+                }
+                
+                
+            }
+            </tbody>
+            
+        </table>
+
+    </div>
+    
+    
+    <!-- News section -->
+    <div class="news-section">
+        <h2>Keep up with the news</h2>
+
+        <div class="news-grid">
+            @foreach (News news in Model.AllNews)
+            {
+                <div class="news-unit">
+                    <img class="news-thumbnail" src="Images/newsImage"/>
+                    <div class="news-body">
+                        <p class="news-date">@news._Date</p>
+                        <p class="news-title">@news._Title</p>
+                        <a class="news-button" href="/NewsPage?newsId=@news._NewsId">Read more</a>
+                    </div>
+                </div>
+            }
+        </div>
+
+    </div>
+    
+</div>

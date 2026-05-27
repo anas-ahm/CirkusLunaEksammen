@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CirkusLuna/CirkusLuna.csproj" />
+  <Project Path="CirkusLunaLibrary/CirkusLunaLibrary.csproj" />
+</Solution>

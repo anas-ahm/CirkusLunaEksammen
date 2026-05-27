@@ -1,0 +1,162 @@
+@page
+@using CirkusLunaLibrary.Model;
+@model CirkusLuna.Pages.AdminPages.EditEmployeesModel;
+
+<div class="content-container">
+    
+    <!-- Reading the url and assigning the data to following properties -->
+    @{
+        string adminId = Request.Query["adminId"];
+        string isAdmin = Request.Query["isAdmin"];
+        string artistId = Request.Query["artistId"];
+        string isArtist = Request.Query["isArtist"];
+    }
+    
+    @if (Model.Admin == null && Model.Artist == null)
+    {
+        <div class="error-div">
+            <h2 class="error-title">Match Error!</h2>
+            <p class="error-text">Couldn't find the person or object you're trying to edit...</p>
+            <a href="/admin/panel" class="error-button">Click here to go back to panel</a>
+        </div>
+    }
+    
+    
+    <!-- if edit is confirmed, show this -->
+    @if (Model.editSuccesAdmin)
+    {
+        <div class="confirm-succes">
+            
+            <h3 class="succes-title">@Model.Admin._Name has succesfully been updated!</h3>
+            
+            <h4 class="succes-title">new info:</h4>
+            <p class="succes-text">Id: @Model.Admin._Id</p>
+            <p class="succes-text">Age: @Model.Admin._Age</p>
+            <p class="succes-text">Email: @Model.Admin._Email</p>
+            <p class="succes-text">Phone number: @Model.Admin._PhoneNumber</p>
+        </div>
+    }
+    
+    
+    <!-- if edit is confirmed, show this -->
+    @if (Model.editSuccesArtist)
+    {
+        <div class="confirm-succes">
+            
+            <h3 class="succes-title">@Model.Artist._Name has succesfully been updated!</h3>
+            
+            <h4 class="succes-title">new info:</h4>
+            <p class="succes-text">Id: @Model.Artist._Id</p>
+            <p class="succes-text">Age: @Model.Artist._Age</p>
+            <p class="succes-text">Email: @Model.Artist._Email</p>
+            <p class="succes-text">Phone number: @Model.Artist._PhoneNumber</p>
+        </div>
+    }
+    
+    @if (Model.Deleted)
+    {
+        <div class="confirm-succes">
+            <h3 class="succes-title">Admin deleted succesfully</h3>
+        </div>
+    }
+    
+    
+    @if (isAdmin == "true" && Model.Admin != null)
+    {
+        /* the action makes sure that we stay on the same handler all the way*/
+        <form method="post">
+            
+            <!-- Admin id as a hidden value -->
+            <input type="hidden" name="adminId" value="@Model.Admin._Id"/>
+            
+            <!-- Name field-->
+            <div class="form-input-field">
+                <label class="form-label">Name</label>
+                <input type="text" name="Name" placeholder="Enter the admin's name here!" value="@Model.Admin._Name" required/>
+            </div>
+            
+            
+            <!-- Age field -->
+            <div class="form-input-field">
+                <label class="form-label">Age</label>
+                <input type="number" name="Age" placeholder="Enter the admin's age here!" value="@Model.Admin._Age" required/>
+            </div>
+            
+            
+            <!-- E-Mail field -->
+            <div class="form-input-field">
+                <label class="form-label">E-mail</label>
+                <input type="email" name="Email" placeholder="Enter the admin's e-mail here!" value="@Model.Admin._Email" required/>
+            </div>
+                
+                
+            <!-- Phone field -->
+            <div class="form-input-field">
+                <label class="form-label">Phone Number</label>
+                <input type="number" name="Number" placeholder="Enter the admin's phone number here!" value="@Model.Admin._PhoneNumber" required/>
+            </div>
+            
+            <!-- Confirm button -->
+            <!-- the asp-page-handler gives the submitted form an id that gets connected to the right backend method-->
+            <button type="submit" class="form-submit" asp-page-handler="SubmitButtonAdmin">Confirm</button>
+            
+            <p>or</p>
+        
+            <div>
+                <button type="submit" asp-page-handler="DeleteAdmin" class="delete-button">Delete Admin</button>
+            </div>
+            
+        </form>
+    }
+    
+    
+    else if (isArtist == "true" && Model.Artist != null)
+    {
+        /* the action makes sure that we stay on the same handler all the way */
+        <form method="post">
+            
+            <!-- Artist id as a hidden value -->
+            <input type="hidden" name="artistId" value="@Model.Artist._Id"/>
+            
+            <!-- Name field-->
+            <div class="form-input-field">
+                <label class="form-label">Name</label>
+                <input type="text" name="Name" placeholder="Enter the artist's name here!" value="@Model.Artist._Name" required/>
+            </div>
+            
+            
+            <!-- Age field -->
+            <div class="form-input-field">
+                <label class="form-label">Age</label>
+                <input type="number" name="Age" placeholder="Enter the artist's age here!" value="@Model.Artist._Age" required/>
+            </div>
+            
+            
+            <!-- E-Mail field -->
+            <div class="form-input-field">
+                <label class="form-label">E-mail</label>
+                <input type="email" name="Email" placeholder="Enter the artist's e-mail here!" value="@Model.Artist._Email" required/>
+            </div>
+                
+                
+            <!-- Phone field -->
+            <div class="form-input-field">
+                <label class="form-label">Phone Number</label>
+                <input type="number" name="Number" placeholder="Enter the artist's phone number here!" value="@Model.Artist._PhoneNumber" required/>
+            </div>
+            
+            <!-- Confirm button -->
+            <!-- the asp-page-handler gives the submitted form an id that gets connected to the right backend method-->
+            <button type="submit" class="form-submit" asp-page-handler="SubmitButtonArtist">Confirm</button>
+            
+            <p>or</p>
+        
+            <div>
+                <button type="submit" asp-page-handler="DeleteArtist" class="delete-button">Delete Artist</button>
+            </div>
+            
+        </form>
+    }
+    
+    
+</div>

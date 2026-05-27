@@ -1,0 +1,154 @@
+@page
+@using CirkusLunaLibrary.Model
+@using CirkusLuna.Pages.Bookings
+@model Booking1Model
+
+<!-- If the show is today or in the past, do not show -->
+@if (Model.Show._DateWithTime.Date <= DateTime.Now.Date)
+{
+    <div class="error-container">
+        <h1>Show not available for booking</h1>
+        <a href="/index" class="error-link">Go back to home page</a>
+    </div>
+    
+}
+
+@if (Model.Show._DateWithTime.Date > DateTime.Now.Date)
+{
+ <div class="content-container">
+    
+    <!-- Info section -->
+    <div class="booking-info-section">
+        
+        <h1 class="booking-title">Booking</h1>
+        
+        <div class="show-info-section">
+            
+            <h2 class="show-info-title">Show Info</h2>
+            
+            <div class="show-info-grid">
+                
+                <div class="show-info-row">
+                    <span class="show-info-label">Date & Time</span>
+                    <span class="show-info-value">@Model.Show._DateWithTime</span>
+                </div>
+                <div class="show-info-row">
+                    <span class="show-info-label">City</span>
+                    <span class="show-info-value">@Model.Show._City</span>
+                </div>
+                <div class="show-info-row">
+                    <span class="show-info-label">Address</span>
+                    <span class="show-info-value">@Model.Show._Address</span>
+                </div>
+                <div class="show-info-row">
+                    <span class="show-info-label">Normal Seats Left</span>
+                    <span class="show-info-value">@Model.Show._AvailableNormalSeats</span>
+                </div>
+                <div class="show-info-row">
+                    <span class="show-info-label">VIP Seats Left</span>
+                    <span class="show-info-value">@Model.Show._AvailableVipSeats</span>
+                </div>
+                <div class="show-info-row">
+                    <span class="show-info-label">Max Parking</span>
+                    <span class="show-info-value">@Model.Show._MaxParking</span>
+                </div>
+                
+            </div>
+            
+            <div class="show-info-artists">
+                
+                <span class="show-info-label">Artists</span>
+                
+                <div class="artist-tag-list">
+                    
+                    @if (Model.Show._Artist != null && Model.Show._Artist.Count > 0)
+                    {
+                        @foreach (Artist artist in Model.Show._Artist)
+                        {
+                            <span class="artist-tag">@artist._Name — @artist._Skill</span>
+                        }
+                    }
+                    
+                    else
+                    {
+                        <span class="show-info-value">No artists assigned</span>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    @if (@Model.TicketLimit == true)
+    {
+        <p class="error-message">Ordered too many!</p>
+    }
+    
+    @if (@Model.IncorrectNumberType == true)
+    {
+        <p class="error-message">Insert exactly 8 numbers</p>
+    }
+    
+    <!-- Formular -->
+    <div class="booking-formular">
+        
+        <form method="post">
+            
+            <!-- in case that we reload the page and the showId in the url disapears -->
+            <!-- we save it in the form as well -->
+            <input name="showId" type="hidden" value="@Model.Show._ShowId"/>
+
+            <div class="booking-section">
+                
+                <!-- Person information -->
+                <h2>Personal Information</h2>
+
+                <div class="form-input-field">
+                    <label class="form-label">Name</label>
+                    <input type="text" name="Name" placeholder="Insert your full name here">
+                </div>
+
+                <div class="form-input-field">
+                    <label class="form-label">Email</label>
+                    <input type="email" name="Email" placeholder="Insert your Email here">
+                </div>
+
+                <div class="form-input-field">
+                    <label class="form-label">Phone Number</label>
+                    <input type="number" name="Number" placeholder="Insert your phone number here">
+                </div>
+            </div>
+
+
+            <!-- Booking Information -->
+            <div class="booking-section">
+                
+                <h2>Booking Information</h2>
+
+                <p>Max 12 tickets per booking!</p>
+
+                <div class="form-input-field">
+                    <label class="form-label">Normal Tickets</label>
+                    <input name="NormalTickets" type="number" placeholder="0" min="0" max="12" value="0"/>
+                </div>
+
+                <div class="form-input-field">
+                    <label class="form-label">Child Tickets</label>
+                    <input name="ChildTickets" type="number" placeholder="0" min="0" max="12" value="0"/>
+                </div>
+
+                <div class="form-input-field">
+                    <label class="form-label">Vip Tickets</label>
+                    <input name="VipTickets" type="number" placeholder="0" min="0" max="12" value="0"/>
+                </div>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit" class="form-submit" asp-page-handler="Booking" href="/Booking-2">Book now</button>
+
+        </form>
+        
+    </div>
+    
+</div>   
+}

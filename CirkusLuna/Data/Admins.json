@@ -1,0 +1,16 @@
+[
+  {
+    "_Id": 2,
+    "_Name": "camilla",
+    "_Age": 55,
+    "_Email": "camilla@gmail.com",
+    "_PhoneNumber": "44445555"
+  },
+  {
+    "_Id": 3,
+    "_Name": "Armin",
+    "_Age": 26,
+    "_Email": "Armin@mail.dk",
+    "_PhoneNumber": "34345656"
+  }
+]

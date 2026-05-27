@@ -1,0 +1,141 @@
+@page
+@using CirkusLunaLibrary.Model
+@model CirkusLuna.Pages.AdminPages.AdminModel
+
+<div class="content-container-panel">
+    
+    
+    <!-- Admin title and add admin button-->
+    <div class="admin-title-div">
+        <h1>Admins</h1>
+        <a href="/Admin/CreateEmployees?addingrole=admin">+ Add admin</a>
+    </div>
+    
+    
+    <!-- Admin list section-->
+    <div class="admin-list-container">
+        @foreach (Admin admin in Model._Admins)
+        {
+            <div class="admin-list-unit">
+                
+                <div class="admin-list-header">
+                    <img src="/Images/profilepicture.png" class="profile-picture"/>
+                    <p class="admin-list-text">@admin._Name</p>
+                </div>
+
+                <div class="admin-list-info">
+                    <p class="admin-list-text">@admin._Id</p>
+                    <p class="admin-list-text">@admin._PhoneNumber</p>
+                    <p class="admin-list-text">@admin._Age</p>
+                    <p class="admin-list-text">@admin._Email</p>
+                </div>
+                
+                <a class="edit-button" href="/admin/editemployees?adminId=@admin._Id&isAdmin=true">Edit Admin</a>
+
+            </div>
+        }
+    </div>
+    
+    
+    <!-- Artist title and add Artist button-->
+    <div class="admin-title-div">
+        <h1>Artists</h1>
+        <a href="/Admin/CreateEmployees?addingrole=artist">+ Add Artist</a>
+    </div>
+    
+    
+    <!-- Admin list section-->
+    <div class="admin-list-container">
+        @foreach (Artist artist in Model._Artists)
+        {
+            <div class="admin-list-unit">
+                
+                <div class="admin-list-header">
+                    <img src="/Images/profilepicture.png" class="profile-picture"/>
+                    <p class="admin-list-text">@artist._Name</p>
+                </div>
+
+                <div class="admin-list-info">
+                    <p class="admin-list-text">@artist._Id</p>
+                    <p class="admin-list-text">@artist._PhoneNumber</p>
+                    <p class="admin-list-text">@artist._Age</p>
+                    <p class="admin-list-text">@artist._Email</p>
+                </div>
+                
+                <a class="edit-button" href="/admin/editemployees?artistId=@artist._Id&isArtist=true">Edit Artist</a>
+
+            </div>
+        }
+    </div>
+    
+    
+    <!-- Show title and add show button-->
+    <div class="admin-title-div">
+        <h1>Shows</h1>
+        <a href="/Admin/CreateNewShow">+ Add Show</a>
+    </div>
+    
+    
+    <!-- Show section -->
+    <div class="admin-list-container">
+        @foreach (Show show in Model._Show)
+        {
+            <div class="admin-list-unit">
+                
+                <div class="admin-list-header">
+                    <img src="/Images/profilepicture.png" class="profile-picture"/>
+                    <p class="admin-list-text">Show Id: @show._ShowId</p>
+                </div>
+
+                <div class="admin-list-info">
+                    <p class="admin-list-text">date and time: @show._DateWithTime</p>
+                    <p class="admin-list-text">City: @show._City</p>
+                    <p class="admin-list-text">Address: @show._Address</p>
+                    <p class="admin-list-text">Max amount of seats: @show._MaxNormalSeats</p>
+                    <p class="admin-list-text">Max Vip seats: @show._MaxVipSeats</p>
+                    <p class="admin-list-text">Max parking: @show._MaxParking</p>
+                    <p class="admin-list-text">Artists: </p>
+                    
+                    @foreach (Artist artist in show._Artist)
+                    {
+                        <p class="admin-artist-display">@artist._Name</p>
+                        <p class="admin-artist-display">@artist._Skill</p>
+                    }
+                </div>
+                
+                <a class="edit-button" href="/admin/editshow?showId=@show._ShowId">Edit Show</a>
+            </div>
+        }
+    </div>
+    
+    
+    <!-- News title and add news button-->
+    <div class="admin-title-div">
+        <h1>News</h1>
+        <a href="/Admin/CreateNews">+ Add news</a>
+    </div>
+    
+    
+    <!-- News Section-->
+    <div class="admin-list-container">
+        @foreach (News news in Model._News)
+        {
+            <div class="admin-list-unit">
+                
+                <div class="admin-list-header">
+                    <img src="/Images/profilepicture.png" class="profile-picture"/>
+                    <p class="admin-list-text">@news._Title</p>
+                </div>
+
+                <div class="admin-list-info">
+                    <p class="admin-list-text">@news._NewsId</p>
+
+                </div>
+                
+                <a class="edit-button" href="/admin/editnews?newsId=@news._NewsId">Edit News</a>
+
+            </div>
+        }
+    </div>
+    
+</div>

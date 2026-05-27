@@ -1,0 +1,115 @@
+@page
+@model CirkusLuna.Pages.AdminPages.EditShowModel
+@using CirkusLunaLibrary.Model
+
+<div class="content-container">
+    
+    @if (Model.Deleted == true)
+    {
+        <div class="confirm-succes">
+            <h3 class="succes-title">Show deleted succesfully</h3>
+        </div>
+    }
+    
+    @if (Model.editSuccesShow == true)
+    {
+        <h3 class="succes-title">The show has succesfully been updated!</h3>
+        
+    }
+    
+    @if (Model.CurrentShow == null)
+    {
+        <div class="error-div">
+            <h2 class="error-title">Match Error!</h2>
+            <p class="error-text">Couldn't find the person or object you're trying to edit...</p>
+            <a href="/admin/panel" class="error-button">Click here to go back to panel</a>
+        </div>
+    }
+    
+    @if (Model.editSuccesShow == false)
+    
+    {
+        
+        <h2>Edit Show</h2>
+        
+        <form method="post">
+            
+            <input type="hidden" name="ShowId" value="@Model.CurrentShow._ShowId" />
+
+            <!-- Date and time slot -->
+            <div class="form-input-field">
+                <label class="form-label">Date and time</label>
+                <input type="datetime-local" name="DateTime" placeholder="Insert day and time for the show" value="@Model.CurrentDate">
+            </div>
+
+            <!-- Max seats slot -->
+            <div class="form-input-field">
+                <label class="form-label">Max Seats</label>
+                <input type="number" class="form-input" name="MaxSeats" placeholder="Insert max amount of seats" value="@Model.CurrentShow._MaxNormalSeats"/>
+            </div>
+
+            <!-- Max Vip seats slot -->
+            <div class="form-input-field">
+                <label class="form-label">Max Vip Seats</label>
+                <input type="number" class="form-input" name="MaxVipSeats" placeholder="Insert max amount of Vip seats" value="@Model.CurrentShow._MaxVipSeats"/>
+            </div>
+
+            <!-- City slot -->
+            <div class="form-input-field">
+                <label class="form-label">City</label>
+                <input type="text" class="form-input" name="City" placeholder="Insert city name" value="@Model.CurrentShow._City"/>
+            </div>
+
+            <!-- Address slot -->
+            <div class="form-input-field">
+                <label class="form-label">Address</label>
+                <input type="text" class="form-input" name="Address" placeholder="Insert address" value="@Model.CurrentShow._Address"/>
+            </div>
+
+            <!-- Max parking slot -->
+            <div class="form-input-field">
+                <label class="form-label">Max Parking Slots</label>
+                <input type="number" class="form-input" name="MaxParkingSlots" placeholder="Insert amount of parking slots" value="@Model.CurrentShow._MaxParking"/>
+            </div>
+
+            <!-- Artists slot-->
+            <div class="form-input-field">
+                <label class="form-label">Choose artists that performs</label>
+
+                @foreach (Artist artist in Model.AllArtists)
+                {
+                    bool isSelected = false;
+
+                    /* if there's a selected artist... */
+                    if (Model.CurrentShow._Artist != null)
+                    {
+                        foreach (Artist showArtist in Model.CurrentShow._Artist)
+                        {
+                            if (showArtist._Id == artist._Id)
+                            {
+                                isSelected = true;
+                            }
+                        }
+                    }
+                    
+                    <div class="form-checkbox-field">
+                        <input type="checkbox" name="SelectedArtists" value="@artist._Id" @(isSelected ? "checked" : "")/>
+                        <label>@artist._Name — @artist._Skill</label>
+                    </div>
+                }
+            </div>
+
+
+            <!-- Submit button -->
+            <button type="submit" class="form-submit" asp-page-handler="EditShow">Confirm</button>
+            
+            <p>or</p>
+
+            <div>
+                <button type="submit" asp-page-handler="DeleteShow" class="delete-button">Delete Show</button>
+            </div>
+            
+        </form>
+    }
+    
+</div>

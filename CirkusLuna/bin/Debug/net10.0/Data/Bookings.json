@@ -1,0 +1,52 @@
+[
+  {
+    "_BookingId": 1,
+    "_BookingDate": "2026-05-26T23:53:14.860557+02:00",
+    "_NumberOfTickets": 2,
+    "_ShowId": 6,
+    "_TicketType": {
+      "_TicketId": 3,
+      "_TicketName": "VipTicket",
+      "_TicketPrice": 235
+    },
+    "_Seat": {
+      "_SeatId": 6,
+      "_Row": 1,
+      "_Number": "6",
+      "_IsVip": true,
+      "_IsAvailable": false
+    },
+    "_Customer": {
+      "_Id": 0,
+      "_Name": "test",
+      "_Age": 0,
+      "_Email": "r@r.dk",
+      "_PhoneNumber": "22334455"
+    }
+  },
+  {
+    "_BookingId": 2,
+    "_BookingDate": "2026-05-26T23:53:14.874888+02:00",
+    "_NumberOfTickets": 2,
+    "_ShowId": 6,
+    "_TicketType": {
+      "_TicketId": 3,
+      "_TicketName": "VipTicket",
+      "_TicketPrice": 235
+    },
+    "_Seat": {
+      "_SeatId": 7,
+      "_Row": 1,
+      "_Number": "7",
+      "_IsVip": true,
+      "_IsAvailable": false
+    },
+    "_Customer": {
+      "_Id": 0,
+      "_Name": "test",
+      "_Age": 0,
+      "_Email": "r@r.dk",
+      "_PhoneNumber": "22334455"
+    }
+  }
+]

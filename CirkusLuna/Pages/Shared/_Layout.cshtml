@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CirkusLuna</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Admin/panel.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Admin/forms.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/booking.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/news.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CirkusLuna.styles.css" asp-append-version="true" />
+</head>
+<body>
+<header class="site-header">
+    <div class="site-header-inner">
+        <nav class="site-nav">
+            <ul class="nav-links nav-left">
+                <li><a href="/" class="nav-link">News</a></li>
+            </ul>
+
+            <div class="logo-container">
+                <a href="/" class="site-logo">CirkusLuna</a>
+                <a href="/" class="site-logo-text">Velkommen til magi og underholdning!</a>
+
+            </div>
+                
+            <ul class="nav-links nav-right">
+                <li><a href="/AboutUs" class="nav-link">About</a></li>
+                <li><a href="/Admin/panel" class="nav-link nav-login">Log in</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2026 - CirkusLuna - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

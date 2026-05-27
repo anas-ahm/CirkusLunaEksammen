@@ -1,0 +1,69 @@
+@page
+@model CirkusLuna.Pages.AdminPages.EditNewsModel
+
+<div class="content-container">
+    
+    @if (Model.Deleted == true)
+    {
+        <div class="confirm-succes">
+            <h3 class="succes-title">News deleted succesfully</h3>
+        </div>
+    }
+
+    @if (Model.editSuccesNews == true)
+    {
+        <div class="confirm-succes">
+
+            <h3 class="succes-title">The news has succesfully been updated!</h3>
+
+            <h4 class="succes-title">new info:</h4>
+            <p class="succes-text">News Id: @Model.News._NewsId</p>
+            <p class="succes-text">Title: @Model.News._Title</p>
+            <p class="succes-text">Text: @Model.News._Text</p>
+        </div>
+    }
+    
+    <!-- Section for if id for edit is unavailable -->
+    @if (Model.CurrentNews == null)
+    {
+        <div class="error-div">
+            <h2 class="error-title">Match Error!</h2>
+            <p class="error-text">Couldn't find the person or object you're trying to edit...</p>
+            <a href="/admin/panel" class="error-button">Click here to go back to panel</a>
+        </div>
+    }
+
+    @if (Model.editSuccesNews == false && Model.CurrentNews != null)
+    {
+        <h2>Edit News</h2>
+
+        <form method="post">
+            
+            <!-- Artist id as a hidden value -->
+            <input type="hidden" name="newsId" value="@Model.CurrentNews._NewsId"/>
+
+            <!-- Title slot -->
+            <div class="form-input-field">
+                <label class="form-label">Title</label>
+                <input type="text" name="Title" placeholder="Insert title" value="@Model.CurrentNews._Title">
+            </div>
+
+            <!-- Text slot -->
+            <div class="form-input-field">
+                <label class="form-label">Text</label>
+                <input type="text" class="form-input" name="Text" placeholder="Insert your news here" value="@Model.CurrentNews._Text"/>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit" class="form-submit" asp-page-handler="EditNews">Confirm</button>
+
+            <p>or</p>
+
+            <div>
+                <button type="submit" asp-page-handler="DeleteNews" class="delete-button">Delete News</button>
+            </div>
+
+        </form>
+    }
+    
+</div>

@@ -1,0 +1,18 @@
+@page
+@model NewsPageModel
+
+<div class="content-container">
+    
+    <div class="title-section">
+        <p class="pre-title-text">News Article - @Model.News._Date</p>
+        <div class="title-line"></div>
+        <h1>@Model.News._Title</h1>
+    </div>
+    
+    <div class="news-text-section">
+        
+        <p class="news-text">@Model.News._Text</p>
+        
+    </div>
+    
+</div>

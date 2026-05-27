@@ -1,0 +1,93 @@
+@page
+@using CirkusLunaLibrary.Model
+@using CirkusLuna.Pages.Bookings
+@model BookingModel2
+
+<div class="seating-container">
+    
+    <h1 class="seat-title">Pick the seat(s) you want to sit in</h1>
+    
+    <div class="stage">Stage</div>
+    
+
+    <form method="post">
+
+        <!-- error message from .cs file -->
+        @foreach (Microsoft.AspNetCore.Mvc.ModelBinding.ModelStateEntry entry in ViewData.ModelState.Values)
+        {
+            @foreach (Microsoft.AspNetCore.Mvc.ModelBinding.ModelError error in entry.Errors)
+            {
+                <p class="error">@error.ErrorMessage</p>
+            }
+        }
+
+        <!-- All the values from booking 1 -->
+        <input name="ShowId" type="hidden" value="@Model.ShowId"/>
+        <input name="Name" type="hidden" value="@Model.Name"/>
+        <input name="Email" type="hidden" value="@Model.Email"/>
+        <input name="Number" type="hidden" value="@Model.Phone"/>
+        <input name="NormalTickets" type="hidden" value="@Model.NormalTickets"/>
+        <input name="VipTickets" type="hidden" value="@Model.VipTickets"/>
+        <input name="ChildTickets" type="hidden" value="@Model.ChildTickets"/>
+        
+
+        <!-- Seating plan-->
+
+        <!-- Vip Seats-->
+        @if (Model.VipTickets.HasValue)
+        {
+            <h3 class="seat-text">Vip Row(s)</h3>
+            <div class="vip-section">
+                
+                @foreach (Seat seat in Model.AllSeats)
+                {
+                    if (seat._IsVip)
+                    {
+
+                        if (seat._IsAvailable)
+                        {
+                            <input name="selectedSeats" value="@seat._SeatId" type="checkbox" class="seats-checkbox-isavailable-vip"/>
+                        }
+
+                        else if (seat._IsAvailable == false)
+                        {
+                            <input name="selectedSeats" value="@seat._SeatId" type="checkbox" class="seats-checkbox-isbooked-vip" disabled/>
+                        }
+
+                    }
+                }
+                
+            </div>
+            
+        }
+
+        <!-- Normal Seats-->
+        @if (Model.NormalTickets.HasValue)
+        {
+            <h3 class="seat-text">Normal Row(s)</h3>
+            <div class="normal-section">
+                @foreach (Seat seat in Model.AllSeats)
+                {
+                    if (seat._IsVip == false)
+                    {
+
+                        if (seat._IsAvailable)
+                        {
+                            <input name="selectedSeats" value="@seat._SeatId" type="checkbox"
+                                   class="seats-checkbox-isavailable-normal"/>
+                        }
+
+                        else if (seat._IsAvailable == false)
+                        {
+                            <input name="selectedSeats" value="@seat._SeatId" type="checkbox"
+                                   class="seats-checkbox-isbooked-normal" disabled/>
+                        }
+                    }
+                }
+            </div>
+        }
+
+        <button type="submit" class="form-submit" asp-page-handler="ConfirmSeats">Confirm seats</button>
+
+    </form>
+</div>

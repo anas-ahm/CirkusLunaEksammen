@@ -1,0 +1,38 @@
+@page
+@model CirkusLuna.Pages.AdminPages.CreateNewNewsModel
+
+<div class="content-container">
+    
+    @if (Model.newsAdded == true)
+    {
+        <div class="confirmation-message">
+            News added succesfully!
+            <a href="/admin/panel">Back to Admin panel!</a>
+        </div>
+    }
+    
+    @if (Model.newsAdded == false)
+    {
+        <h2>Add new news</h2>
+
+        <form method="post">
+
+            <!-- Title slot -->
+            <div class="form-input-field">
+                <label class="form-label">Title</label>
+                <input type="text" name="Title" placeholder="Insert title">
+            </div>
+
+            <!-- Text slot -->
+            <div class="form-input-field">
+                <label class="form-label">Text</label>
+                <input type="text" class="form-input" name="Text" placeholder="Insert your news here"/>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit" class="form-submit" asp-page-handler="News">Confirm</button>
+
+        </form>   
+    }
+
+</div>

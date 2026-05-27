@@ -1,0 +1,11 @@
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/bin/Debug/net10.0/CirkusLunaLibrary.deps.json
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/bin/Debug/net10.0/CirkusLunaLibrary.dll
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/bin/Debug/net10.0/CirkusLunaLibrary.pdb
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.AssemblyInfoInputs.cache
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.AssemblyInfo.cs
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.csproj.CoreCompileInputs.cache
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.dll
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/refint/CirkusLunaLibrary.dll
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/CirkusLunaLibrary.pdb
+/Users/anas.ahm/Documents/Coding/Datamatiker/CirkusLuna Eksammen/CirkusLunaLibrary/obj/Debug/net10.0/ref/CirkusLunaLibrary.dll

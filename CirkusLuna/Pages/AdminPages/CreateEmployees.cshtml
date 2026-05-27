@@ -1,0 +1,146 @@
+@page
+@model CirkusLuna.Pages.AdminPages.CreateEmployeesModel
+
+<div class="content-container">
+    
+    
+    @if (Model.adminCreatedSucces || Model.artistCreatedSucces)
+    {
+        <div class="confirmation-message">
+            Person added succesfully!
+            <a href="/Admin/panel">Back to admin panel!</a>
+        </div>
+    }
+    
+    
+    else
+    {
+        <div class="formular-container">
+            
+            
+            <!-- creating a variable, "addingrole" that looks for the value of that variable in the url -->
+            <!-- if the value is admin, it shows the formular for only admin -->
+            @{
+                string addingrole = Request.Query["addingrole"];
+            }
+            
+            
+            <!-- if addingrole is admin, show this: -->
+            @{
+                if (addingrole == "admin")
+                {
+                    <div class="form-title">
+                        <h2>Add a new admin!</h2>
+                        <a href="/admin/panel" class="form-back-button">← Back</a>
+                    </div>
+                    
+                    @if (@Model.IncorrectNumberType == true)
+                    {
+                        <p class="error-meesage">Insert exactly 8 numbers</p>
+                    }
+        
+                    <form method="post">
+            
+                        <!-- This is a hidden input filed that gets automatically filled with a worker id -->
+                        <input  type="hidden" name="adminId" value="@Model._AdminId" />
+            
+            
+                        <!-- Name field-->
+                        <div class="form-input-field">
+                            <label class="form-label">Name</label>
+                            <input type="text" name="Name" placeholder="Enter the admin's name here!" required/>
+                        </div>
+            
+            
+                        <!-- Age field -->
+                        <div class="form-input-field">
+                            <label class="form-label">Age</label>
+                            <input type="number" name="Age" placeholder="Enter the admin's age here!" required/>
+                        </div>
+            
+            
+                        <!-- E-Mail field -->
+                        <div class="form-input-field">
+                            <label class="form-label">E-mail</label>
+                            <input type="email" name="Email" placeholder="Enter the admin's e-mail here!" required/>
+                        </div>
+                
+                
+                        <!-- Phone field -->
+                        <div class="form-input-field">
+                            <label class="form-label">Phone Number</label>
+                            <input type="number" name="Number" placeholder="Enter the admin's phone number here!" required/>
+                        </div>
+                
+                
+                        <!-- Confirm button -->
+                        <!-- the asp-page-handler gives the submitted form an id that gets connected to the right backend method-->
+                        <button type="submit" class="form-submit" asp-page-handler="Admin">Confirm</button>
+            
+                    </form>
+                }
+
+                
+                /* if addingrole is artist, show this: */
+                else if (addingrole == "artist")
+                {
+                    <h2>Add a new artist!</h2>
+                    
+                    @if (@Model.IncorrectNumberType == true)
+                    {
+                        <p class="error-meesage">Insert exactly 8 numbers</p>
+                    }
+        
+                    <form method="post">
+            
+                        <!-- This is a hidden input filed that gets automatically filled with a worker id -->
+                        <input  type="hidden" name="employeeId" value="@Model._ArtistId" />
+            
+            
+                        <!-- Name field-->
+                        <div class="form-input-field">
+                            <label class="form-label">Name</label>
+                            <input type="text" name="Name" placeholder="Enter the artist's name here!" required/>
+                        </div>
+            
+            
+                        <!-- Age field -->
+                        <div class="form-input-field">
+                            <label class="form-label">Age</label>
+                            <input type="number" name="Age" placeholder="Enter the artist's age here!" required/>
+                        </div>
+            
+            
+                        <!-- E-Mail field -->
+                        <div class="form-input-field">
+                            <label class="form-label">E-mail</label>
+                            <input type="email" name="Email" placeholder="Enter the artist's e-mail here!" required/>
+                        </div>
+                
+                
+                        <!-- Phone field -->
+                        <div class="form-input-field">
+                            <label class="form-label">Phone Number</label>
+                            <input type="number" name="Number" placeholder="Enter the artist's phone number here!" />
+                        </div>
+                        
+                        
+                        
+                        <!-- Skills field-->
+                        <div class="form-input-field">
+                            <label class="form-label">Skills</label>
+                            <textarea name="Skill" placeholder="Enter skills separated by commas, syntax example: Juggling, Acrobatics, Magic"></textarea>
+                        </div>
+                        
+                
+                        
+                        <!-- Confirm button -->
+                        <!-- the asp-page-handler gives the submitted form an id that gets connected to the right backend method-->
+                        <button type="submit" class="form-submit" asp-page-handler="Artist">Confirm</button>
+            
+                    </form>
+                }
+            }
+        </div>
+    }
+</div>

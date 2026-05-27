@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CirkusLuna/1.0.0": {
+        "dependencies": {
+          "CirkusLunaLibrary": "1.0.0"
+        },
+        "runtime": {
+          "CirkusLuna.dll": {}
+        }
+      },
+      "CirkusLunaLibrary/1.0.0": {
+        "runtime": {
+          "CirkusLunaLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CirkusLuna/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CirkusLunaLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
